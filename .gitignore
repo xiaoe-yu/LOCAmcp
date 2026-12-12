@@ -1,0 +1,29 @@
+# 编译产物
+build/
+out/
+*.exe
+*.test
+
+# 密钥 / 证书 / 个人数据（绝不入库）
+*.jks
+*.pem
+*.key
+newcards*.json
+license.dat
+*-evidence*
+seal.list
+seal.txt
+config.env
+
+# 私人备份 / 临时文件
+_work/
+_tools/
+*.bak
+*.bak-*
+*.old
+*.tmp
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
